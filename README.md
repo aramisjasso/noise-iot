@@ -156,3 +156,7 @@ git push origin main
 
 Los mensajes de commit van en inglés, en una sola línea y siguiendo
 [Conventional Commits](https://www.conventionalcommits.org/): `tipo(alcance): resumen`.
+
+
+claude mcp add postgres -e DATABASE_URI="postgresql://noise_app:45800a355777150020475c817b2f2e0d460a36ce1e3f8e17@localhost:5432/noise_iot" -- uvx postgres-mcp
+--access-mode=unrestricted
